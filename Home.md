@@ -19,7 +19,9 @@ We will start building a parser that will enables us to check that a code is syn
 ##Parsing techniques taken into consideration
 
 **TOP-DOWN**: starts constructing the parse tree from the start symbol and then tries to transform the start symbol to the input
+
     * _Recursive descent parsing_ : It uses recursive procedures to process the input, this leads to backtracking problems. If one derivation of a production fails, the syntax analyzer restarts the process using different rules. This technique may process the input string more than once. 
+
     * _Predictive Parser_ : To avoid backtracking problems we use a stack and a parsing table to parse the input and generate a parse tree.
 
 **BOTTOM-UP**: parsing starts with the input symbols and tries to construct the parse tree up to the start symbol. It's usually more efficient but harder to implement
