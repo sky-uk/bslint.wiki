@@ -13,13 +13,6 @@ A Language is made of
 * **non-terminal symbols**: symbols that can be replaced (such as variables)
 * **production rules**: the rules that define the language grammar
 
-A program can have various kinds of errors at various stages:
-
-* **Lexical** : name of some identifier typed incorrectly
-* **Syntactical** : missing semicolon or unbalanced parenthesis
-* **Semantical** : incompatible value assignment
-* **Logical** : code not reachable, infinite loop
-
 ##What will we build
 
 We will start building a lexer that will enables us to check that a code is lexically correct matching a given program against a set of grammar rules and divide the code in valid tokens using regular expressions. 
@@ -45,7 +38,12 @@ And we can approach the tokens list in different ways, such as:
 
 ##Code errors management
 
+A program can have various kinds of errors at various stages:
 
+* **Lexical** : name of some identifier typed incorrectly
+* **Syntactical** : missing semicolon or unbalanced parenthesis
+* **Semantical** : incompatible value assignment
+* **Logical** : code not reachable, infinite loop
 
 We'll have to be able to recover from this sort of errors and continue with parsing the code. 
 The main error-recovery strategies we've taken into considerations are
