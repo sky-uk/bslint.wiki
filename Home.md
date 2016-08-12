@@ -1,7 +1,7 @@
 #Roku Linter Wiki
 
 ##How is a programming language composed? 
-A Programming language is made up **Static Aspects** and **Dynamic Aspects**, in the scope of this project we will take care only of Static Aspects.
+A Programming language is made up **Static Aspects** and **Dynamic Aspects**, however, in the scope of this project we will take care only of Static Aspects.
 
 Static aspects basically are: 
 * **Syntax**: the structure of a language, defines the valid constructs of a given language.
