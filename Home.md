@@ -34,7 +34,7 @@ And we can approach the tokens list in different ways, such as:
 
 * _Predictive Parser_ : To avoid backtracking problems we use a stack and a parsing table to parse the input and generate a parse tree.
 
-**BOTTOM-UP**: parsing starts with the input symbols and tries to construct the parse tree up to the start symbol. It's usually more efficient but harder to implement
+**BOTTOM-UP**: we construct the parse tree starting from the end, up to the start symbol. It's usually more efficient but harder to implement
 
 ##Code errors management
 
