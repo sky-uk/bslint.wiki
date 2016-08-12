@@ -15,7 +15,7 @@ A Language is made of
 
 ##What will we build
 
-We'll start building a lexer that will enables us to check that a code is lexically correct, matching a given stream of characters against a set of grammar rules. The characters will be divided into tokens using regular expressions. 
+We'll start building a lexer that will enables us to check that some code is lexically correct, matching a given stream of characters against a set of grammar rules. The characters will be divided into tokens using regular expressions. 
 
 Once we've got a list of valid tokens we will parse them, checking for syntactical errors. 
 
