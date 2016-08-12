@@ -10,13 +10,30 @@ Static aspects basically are:
 
 A Language is made of 
 * **terminal symbols**: elementary symbols of the language
-* **non-terminal symbols**: that can be replaced (such as variables)
+* **non-terminal symbols**: symbols that can be replaced (such as variables)
 * **production rules**: the rules that define the language grammar
 
+A program can have various kinds of errors at various stages:
+
+* **Lexical** : name of some identifier typed incorrectly
+* **Syntactical** : missing semicolon or unbalanced parenthesis
+* **Semantical** : incompatible value assignment
+* **Logical** : code not reachable, infinite loop
+
 ##What will we build
-We will start building a parser that will enables us to check that a code is syntactically correct matching a given program against a set of grammar rules. 
+
+We will start building a lexer that will enables us to check that a code is lexically correct matching a given program against a set of grammar rules and divide the code in valid tokens using regular expressions. 
+
+Once we've got a list of valid tokens we will parse them, to check for syntactical errors. 
 
 ##Parsing techniques taken into consideration
+
+There are various types of parsers:
+* LR - Left Right 
+* GLR - Generalized Left Right 
+* LALR - Look Ahead Left Right 
+
+And we can approach the tokens list in different ways, such as: 
 
 **TOP-DOWN**: starts constructing the parse tree from the start symbol and then tries to transform the start symbol to the input
 
@@ -28,12 +45,7 @@ We will start building a parser that will enables us to check that a code is syn
 
 ##Code errors management
 
-A program can have various kinds of errors at various stages:
 
-* **Lexical** : name of some identifier typed incorrectly
-* **Syntactical** : missing semicolon or unbalanced parenthesis
-* **Semantical** : incompatible value assignment
-* **Logical** : code not reachable, infinite loop
 
 We'll have to be able to recover from this sort of errors and continue with parsing the code. 
 The main error-recovery strategies we've taken into considerations are
