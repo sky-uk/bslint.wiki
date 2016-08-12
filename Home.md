@@ -52,4 +52,4 @@ The main error-recovery strategies we've taken into considerations are
 | Techniques    | Description     | Advantages           | Disadvantages  |
 | ------------- | --------------- | -------------------- | -------------- |
 | Panic Mode| If we encounter a statement with an error, we skip the statement| Cool Name, easier to implement| |
-| Statement Mode| If we encounter a statement with an error we try to guess an appropriate correction| We mustn't skip any statements and all the code gets checked every time|If we guess the wrong think we can generate infinite loops|
+| Statement Mode| If we encounter a statement with an error, we try to guess an appropriate correction| We mustn't skip any statements and all the code gets checked every time|If we guess the wrong thing we can generate infinite loops|
