@@ -4,20 +4,20 @@
 A Programming language is made up **Static Aspects** and **Dynamic Aspects**, in the scope of this project we will take care only of Static Aspects.
 
 Static aspects basically are: 
-* **Syntax**
-* **Scope**
-* **Type Checking**
+* **Syntax**: the structure of a language, defines the valid constructs of a given language.
+* **Scope**: scope of the variables, which differ for different languages. 
+* **Type Checking**: checking the types in the assignments and similar. 
 
 A Language is made of 
-* **terminal symbols**: elementary symbols of the language
-* **non-terminal symbols**: symbols that can be replaced (such as variables)
+* **terminal symbols**: elementary symbols of the language.
+* **non-terminal symbols**: symbols that can be replaced (such as variables).
 * **production rules**: the rules that define the language grammar
 
 ##What will we build
 
-We will start building a lexer that will enables us to check that a code is lexically correct matching a given program against a set of grammar rules and divide the code into valid tokens using regular expressions. 
+We'll start building a lexer that will enables us to check that a code is lexically correct, matching a given stream of characters against a set of grammar rules. The characters will be divided into tokens using regular expressions. 
 
-Once we've got a list of valid tokens we will parse them, to check for syntactical errors. 
+Once we've got a list of valid tokens we will parse them, checking for syntactical errors. 
 
 ##Parsing techniques taken into consideration
 
