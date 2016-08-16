@@ -1,6 +1,6 @@
 #DECIDING OUR STACK
 
-Here we will explain the reason for which we choose some technologies and not others. 
+Here we will explain the reason for which we chose some technologies and not others. 
 
 ##Why we didn't use ANTLR (or similar) 
 
