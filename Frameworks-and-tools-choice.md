@@ -1,0 +1,9 @@
+#DECIDING OUR STACK
+
+Here we will explain the reason for which we choose some technologies and not others. 
+
+##Why we didn't use ANTLR (or similar) 
+
+While studying how to write a parser we came across a series of tools that could help us achieving our goal, one of this is ANTLR(ANother Tool for Language Recognition). ANTLR his a tool that given a certain grammar generates a lever and a parser ready to use. 
+We decided not to use this tool because of the requirements we wonted to achieve. One of our biggest goals is giving the user some meaningful error messages and this wouldn't have been possibile using some automatically generated lexer, because of the nature of the language and the approach we took at parsing the whole program. 
+
