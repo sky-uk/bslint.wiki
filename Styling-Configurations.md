@@ -18,3 +18,7 @@
 * Class names should match the file name.
 * One class per file.
 * All function parameters should also be prefixed with an underscore to avoid name clashes.
+
+##Various##
+* Maximum Line Length
+* Source File Encoding
