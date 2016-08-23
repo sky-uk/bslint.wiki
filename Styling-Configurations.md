@@ -1,6 +1,6 @@
 ##Basics##
 
-* Spaces for a tab indentation.
+* Number paces for a tab indentation.
 * All code correctly spelled in English.
 * Code should be trace free. (No Print, no ?)
 * Code should be comment free. Unless its a TODO.
