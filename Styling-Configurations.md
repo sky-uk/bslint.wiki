@@ -22,7 +22,4 @@
 * Source File Encoding
 * No more than one empty line in brs files
 * Add one space to either side of operators apart from colons.
-
-
-##Possible Style Rules##
-* Spacing. Method name immediately followed by a colon, default argument values listed with no space in between.
+* Spacing in method declaration
