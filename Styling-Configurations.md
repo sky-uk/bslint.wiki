@@ -7,7 +7,6 @@
 * TODOs should be initialed. (ex: "'DS TODO something to do")
 * Functions and function parameters to explicitly declare types (Void counts as a type).
 * brs variable types should be capitalised eg Boolean, Void, String
-* Add a space before closing XML tags.
 * Use tabs or spaces for indentation but not both.
 
 ##Naming##
