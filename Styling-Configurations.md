@@ -5,7 +5,6 @@
 * Code should be trace free. (No Print, no ?)
 * Code should be comment free. Unless its a TODO.
 * TODOs should be initialed. (ex: "'DS TODO something to do")
-* Number of empty lines between functions
 * Functions and function parameters to explicitly declare types (Void counts as a type).
 * brs variable types should be capitalised eg Boolean, Void, String
 * Add a space before closing XML tags.
