@@ -3,8 +3,8 @@
 * Number of spaces for a tab indentation.
 * All code correctly spelled in English.
 * Code should be trace free. (No Print, no ?)
-* Code should be comment free. Unless its a TODO.
-* TODOs should be initialed. (ex: "'DS TODO something to do")
+*** Code should be comment free. Unless its a TODO.**
+*** TODOs should be initialed. (ex: "'DS TODO something to do")**
 * Functions and function parameters to explicitly declare types (Void counts as a type).
 * brs variable types should be capitalised eg Boolean, Void, String
 * Use tabs or spaces for indentation but not both.
