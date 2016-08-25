@@ -31,11 +31,8 @@ All code correctly spelled in English.
 Code should be trace free. (No Print, no ?)
 - Print statements not allowed: line number:x
 
-Code should be comment free. Unless its a TODO.
-- Only TODO comments allowed: line number:x
-
-TODOs should be initialed. (ex: "'DS TODO something to do")
-- Only TODO comments that are initialed are allowed: line number:x
+Code should be comment free. Unless its an initialled TODO. (ex: "'DS TODO something to do")
+- Comments must be TODOs and must be initialled. Line number:x 
 
 Functions and function parameters to explicitly declare types (Void counts as a type).
 - Must declare return and parameter types: line number:x
