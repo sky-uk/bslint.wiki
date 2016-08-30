@@ -10,9 +10,6 @@ No more than one empty line in brs files:
 Variables should always begin with a lower case first letter:
 - Variables must begin with a lowercase letter: line number:x
 
-Class names should match the file name.
-- Class name must be the same as the filename
-
 One class per file.
 - Only one class is allowed per file: line number:x
 
