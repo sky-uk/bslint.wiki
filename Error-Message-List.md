@@ -10,9 +10,6 @@ No more than one empty line in brs files:
 Variables should always begin with a lower case first letter:
 - Variables must begin with a lowercase letter: line number:x
 
-One class per file.
-- Only one class is allowed per file: line number:x
-
 All function parameters should also be prefixed with an underscore to avoid name clashes.
 - Function parameters must begin with an underscore. line number:x
 
