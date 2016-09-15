@@ -6,7 +6,8 @@ The package is published on pip3, so to install just follow the following instru
 
 2. Type `pip3 install bslint`. Optionally you can type `pip3 install bslint --upgrade` if you already have bslint and just want to upgrade it to the latest version. 
 
-3. From the terminal, go to the directory where your bright script project is and type `bslint`
+3. If this the first time you're installing bslint then you will need to type `pip3 install pyenchant`. 
+4. From the terminal, go to the directory where your bright script project is and type `bslint`
 
 ##Basic Options
 
