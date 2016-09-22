@@ -1,5 +1,0 @@
-- Card broken into smaller tasks
-- Card has acceptance criteria
-- Card has been estimated
-- Card has unit tests
-- Team has seen a mini-showcase of the work completed on the card and the pull-request has 2 approvers
