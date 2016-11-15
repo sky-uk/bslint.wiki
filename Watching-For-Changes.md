@@ -22,4 +22,4 @@ function executeBSLint (file) {
 }
 ```
 
-The run `node gulp-bslint.js`
+Then run `node gulp-bslint.js`
